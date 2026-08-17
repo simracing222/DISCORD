@@ -1,0 +1,5 @@
+# Rename this file to .env for local use.
+# Never commit or share the real token.
+DISCORD_TOKEN=your_bot_token_here
+GUILD_ID=your_discord_server_id_here
+NODE_ENV=production

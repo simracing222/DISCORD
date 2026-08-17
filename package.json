@@ -1,0 +1,20 @@
+{
+  "name": "simracing-kuwait-bot",
+  "version": "2.0.0",
+  "description": "Sim Racing Kuwait Discord Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js",
+    "check": "node --check bot.js && node --check commands.js && node --check database.js && node --check colors.js && node --check data.js"
+  },
+  "keywords": ["discord", "bot", "sim-racing", "kuwait"],
+  "author": "Sim Racing Kuwait",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2",
+    "node-schedule": "^2.1.1",
+    "sqlite3": "^6.0.1"
+  }
+}

@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  simracing-kuwait-bot:
+    build: .
+    container_name: simracing-kuwait-bot
+    restart: always
+    environment:
+      - DISCORD_TOKEN=${DISCORD_TOKEN}
+      - GUILD_ID=${GUILD_ID}
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    networks:
+      - simracing-kuwait-network
+
+networks:
+  simracing-kuwait-network:
+    driver: bridge
